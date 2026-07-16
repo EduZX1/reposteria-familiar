@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bizcochos y postres artesanales para toda ocasión." />
+  <title>Repostería Familiar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="barra">
+    <a class="marca" href="#inicio">Repostería Familiar</a>
+
+    <button class="menu-boton" id="menuBoton" aria-label="Abrir menú">
+      ☰
+    </button>
+
+    <nav id="menu">
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-contenido">
+        <p class="etiqueta">Hecho en familia</p>
+        <h1>Bizcochos y postres hechos con cariño</h1>
+        <p>
+          Esta es una página provisional. Pronto añadiremos nuestro nombre,
+          fotos, sabores, precios y formas de ordenar.
+        </p>
+        <a class="boton" href="#productos">Ver productos</a>
+      </div>
+    </section>
+
+    <section class="seccion" id="productos">
+      <div class="encabezado-seccion">
+        <p class="etiqueta">Lo que preparamos</p>
+        <h2>Nuestros productos</h2>
+        <p>Por ahora usamos ejemplos mientras reunimos las fotos e información reales.</p>
+      </div>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="foto-placeholder">🎂</div>
+          <h3>Bizcochos personalizados</h3>
+          <p>Para cumpleaños, bodas, aniversarios y otras celebraciones.</p>
+        </article>
+
+        <article class="tarjeta">
+          <div class="foto-placeholder">🧁</div>
+          <h3>Cupcakes</h3>
+          <p>Disponibles en diferentes sabores y decoraciones.</p>
+        </article>
+
+        <article class="tarjeta">
+          <div class="foto-placeholder">🍰</div>
+          <h3>Postres</h3>
+          <p>Opciones artesanales preparadas por encargo.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion seccion-suave" id="nosotros">
+      <div class="dos-columnas">
+        <div>
+          <p class="etiqueta">Nuestra historia</p>
+          <h2>Un negocio familiar en crecimiento</h2>
+        </div>
+        <p>
+          Estamos comenzando este proyecto para compartir bizcochos y postres
+          hechos en familia. Más adelante añadiremos aquí la historia real del
+          negocio y de la persona que prepara cada creación.
+        </p>
+      </div>
+    </section>
+
+    <section class="seccion" id="contacto">
+      <div class="contacto-caja">
+        <p class="etiqueta">Pedidos y cotizaciones</p>
+        <h2>Próximamente</h2>
+        <p>
+          Cuando tengan el número, Instagram o Facebook del negocio, podemos
+          conectar aquí un botón directo para ordenar.
+        </p>
+        <button class="boton boton-secundario" id="botonPrueba">
+          Probar la página
+        </button>
+        <p class="mensaje" id="mensajePrueba" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="anio"></span> Repostería Familiar. Página provisional.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
